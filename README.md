@@ -1,6 +1,6 @@
 # House Price Prediction | Ames Housing
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nishant-Itankar/House-Price-Prediction/blob/main/House_Price_Prediction_Capstone.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nishant-Itankar/House-Price-Prediction/blob/main/House_Price_Prediction.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn)
 ![Project](https://img.shields.io/badge/Project-Regression-success)
@@ -57,13 +57,13 @@ The following results are from the **held-out test set**. Error metrics are show
 The following gallery uses the exported notebook visualizations stored in `Screenshots/`.
 
 ### Sale price distribution
-![SalePrice distribution](Screenshots/saleprice_distribution.png)
+![SalePrice distribution](Screenshots/salePrice_distribution.png)
 
 ### Feature correlation
 ![Feature correlation](Screenshots/feature_correlation.png)
 
 ### Sale price by overall quality
-![Sale price by overall quality](Screenshots/price_by_quality.png)
+![Sale price by overall quality](Screenshots/price_by_quantity.png)
 
 ### Model comparison
 ![Model comparison](Screenshots/model_comparison.png)
@@ -86,9 +86,9 @@ House-Price-Prediction/
     ├── actual_vs_predicted.png
     ├── feature_correlation.png
     ├── model_comparison.png
-    ├── price_by_quality.png
+    ├── price_by_quantity.png
     ├── residual_diagnostics.png
-    └── saleprice_distribution.png
+    └── salePrice_distribution.png
 ```
 
 ## Run the project
@@ -136,4 +136,3 @@ The Ames Housing dataset was compiled by Dean De Cock for data science education
 ---
 
 **Project repository:** [Nishant-Itankar / House-Price-Prediction](https://github.com/Nishant-Itankar/House-Price-Prediction)
-
