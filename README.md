@@ -54,25 +54,25 @@ The following results are from the **held-out test set**. Error metrics are show
 
 ## Project screenshots
 
-The following gallery uses the exported notebook visualizations stored in `screenshots/`.
+The following gallery uses the exported notebook visualizations stored in `Screenshots/`.
 
 ### Sale price distribution
-![SalePrice distribution](screenshots/saleprice_distribution.png)
+![SalePrice distribution](Screenshots/saleprice_distribution.png)
 
 ### Feature correlation
-![Feature correlation](screenshots/feature_correlation.png)
+![Feature correlation](Screenshots/feature_correlation.png)
 
 ### Sale price by overall quality
-![Sale price by overall quality](screenshots/price_by_quality.png)
+![Sale price by overall quality](Screenshots/price_by_quality.png)
 
 ### Model comparison
-![Model comparison](screenshots/model_comparison.png)
+![Model comparison](Screenshots/model_comparison.png)
 
 ### Actual vs. predicted prices
-![Actual vs predicted](screenshots/actual_vs_predicted.png)
+![Actual vs predicted](Screenshots/actual_vs_predicted.png)
 
 ### Residual diagnostics
-![Residual diagnostics](screenshots/residual_diagnostics.png)
+![Residual diagnostics](Screenshots/residual_diagnostics.png)
 
 ## Repository structure
 
@@ -82,7 +82,7 @@ House-Price-Prediction/
 ├── data.csv
 ├── model_results.csv
 ├── README.md
-└── screenshots/
+└── Screenshots/
     ├── actual_vs_predicted.png
     ├── feature_correlation.png
     ├── model_comparison.png
@@ -136,3 +136,4 @@ The Ames Housing dataset was compiled by Dean De Cock for data science education
 ---
 
 **Project repository:** [Nishant-Itankar / House-Price-Prediction](https://github.com/Nishant-Itankar/House-Price-Prediction)
+
