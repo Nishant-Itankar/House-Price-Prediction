@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2,Selected Model,Evaluation Set,Target
+Linear Regression,14894.623791941623,22745.151851551924,0.9325528121261122,False,Held-out Test Set,SalePrice (USD)
+Ridge Regression,16393.35922280668,25058.577352785152,0.9181348638918196,False,Held-out Test Set,SalePrice (USD)
+Gradient Boosting,16102.429669238547,29373.255188591895,0.887516111170643,False,Held-out Test Set,SalePrice (USD)
+Random Forest,17380.946944917927,30387.69767284877,0.8796123991452649,False,Held-out Test Set,SalePrice (USD)
